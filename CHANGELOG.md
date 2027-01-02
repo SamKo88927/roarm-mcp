@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- CI runs the headless checks on Windows with Python 3.13.
+
 - `serverInfo.version` reports the roarm-mcp version instead of the MCP SDK's.
 - Dockerfile (simulated arm over stdio) and `glama.json`, so MCP directories can start and inspect the server.
 
