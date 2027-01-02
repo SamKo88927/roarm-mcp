@@ -11,7 +11,7 @@ uv run pyright
 uv run pytest -q --cov=roarm_mcp
 ```
 
-CI runs the same commands on Linux and macOS and fails below 90% coverage.
+CI runs the same commands on Linux, macOS and Windows and fails below 90% coverage.
 
 ## Rules for changes
 
